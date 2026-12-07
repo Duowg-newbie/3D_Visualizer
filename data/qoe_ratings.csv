@@ -1,0 +1,4 @@
+﻿model,id,decision,mos,identity,geometry,texture,back_hair,defects,note,updated_at
+facelift,cfd__CFD-AF-204-067-N__8cba63ab,unset,2.75,3,3,2,3,,,2026-12-05T18:25:15.535Z
+hq-head-generation,cfd__CFD-AF-204-067-N__8cba63ab,fail,3.5,5,3,5,1,Lỗi tóc / Gáy,,2026-12-06T02:43:52.801Z
+hq-head-generation,cfd__CFD-AF-213-126-N__eff274ea,unset,4,4,,,,,,2026-12-06T02:44:06.597Z

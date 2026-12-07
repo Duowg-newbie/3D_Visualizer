@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-06T02:44:06.620Z",
+  "count": 3,
+  "ratings": {
+    "facelift::cfd__CFD-AF-204-067-N__8cba63ab": {
+      "key": "facelift::cfd__CFD-AF-204-067-N__8cba63ab",
+      "modelKey": "facelift",
+      "id": "cfd__CFD-AF-204-067-N__8cba63ab",
+      "decision": "unset",
+      "scores": {
+        "identity": 3,
+        "geometry": 3,
+        "texture": 2,
+        "backHair": 3
+      },
+      "mos": 2.75,
+      "defects": [],
+      "note": "",
+      "updatedAt": "2026-12-05T18:25:15.535Z"
+    },
+    "hq-head-generation::cfd__CFD-AF-204-067-N__8cba63ab": {
+      "key": "hq-head-generation::cfd__CFD-AF-204-067-N__8cba63ab",
+      "modelKey": "hq-head-generation",
+      "id": "cfd__CFD-AF-204-067-N__8cba63ab",
+      "decision": "fail",
+      "scores": {
+        "identity": 5,
+        "geometry": 3,
+        "texture": 5,
+        "backHair": 1
+      },
+      "mos": 3.5,
+      "defects": [
+        "Lỗi tóc / Gáy"
+      ],
+      "note": "",
+      "updatedAt": "2026-12-06T02:43:52.801Z"
+    },
+    "hq-head-generation::cfd__CFD-AF-213-126-N__eff274ea": {
+      "key": "hq-head-generation::cfd__CFD-AF-213-126-N__eff274ea",
+      "modelKey": "hq-head-generation",
+      "id": "cfd__CFD-AF-213-126-N__eff274ea",
+      "decision": "unset",
+      "scores": {
+        "identity": 4
+      },
+      "mos": 4,
+      "defects": [],
+      "note": "",
+      "updatedAt": "2026-12-06T02:44:06.597Z"
+    }
+  }
+}

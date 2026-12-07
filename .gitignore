@@ -1,3 +1,11 @@
+# Next.js / Node.js
+node_modules/
+.next/
+out/
+.env*.local
+npm-debug.log*
+tsconfig.tsbuildinfo
+
 # Python
 __pycache__/
 *.py[cod]
@@ -13,5 +21,13 @@ Thumbs.db
 ehthumbs.db
 .DS_Store
 
-# Không bỏ qua thư mục data/ vì đây là nơi chứa file 3D cho GitHub Pages!
-!data/
+# Thư mục ảnh chụp màn hình cá nhân (không liên quan web)
+Screenshots/
+
+# Thư mục staging & dữ liệu 3D nặng (đã lưu trên Hugging Face Dataset)
+.hf_staging/
+data/models/
+data/images/
+
+# Giữ lại manifest.json cho web
+!public/data/manifest.json
